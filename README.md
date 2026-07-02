@@ -92,20 +92,21 @@ The issue was detected, corrected, and verified before further analysis to ensur
 
 ## 📁 Project Structure
 
+```text
 Netflix-Data-Analysis/
 │
 ├── data/
-│ └── netflix_titles.csv
+│   └── netflix_titles.csv
 │
 ├── notebook/
-│ └── Netflix_Data_Analysis.ipynb
+│   └── Netflix_Data_Analysis.ipynb
 │
 ├── images/
 │
 ├── README.md
 ├── requirements.txt
 └── LICENSE
-
+```
 ---
 
 ## 🚀 Future Improvements
